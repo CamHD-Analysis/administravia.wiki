@@ -27,3 +27,4 @@ or if you have a lazycache running
 
 
 * Run region analysis:  `python scripts/make_regions_files.py RS03ASHS/PN03B/06-CAMHDA301/2016/01/01/CAMHDA301-20160101T030000Z_optical_flow.json --force --lazycache-url http://localhost:8080/v1/org/oceanobservatories/rawdata/files/`
+
